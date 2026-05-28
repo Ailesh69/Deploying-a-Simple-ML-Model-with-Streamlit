@@ -9,7 +9,7 @@ st.title("AI Predicted Student Marks🫨")
 st.write("Enter the number of hours studied to predict the marks scored by a student.")
 
 #taking input 
-Hours = st.number_input("Hours Studied", min_value = 0.0 , max_value = 24.0 , steps= 0.1)
+Hours = st.number_input("Hours Studied", min_value = 0.0 , max_value = 24.0 , step= 0.1)
 if st.button("Predict Marks"):
     try:
         data = [[Hours]]
